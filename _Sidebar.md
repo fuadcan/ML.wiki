@@ -5,3 +5,7 @@ ML in R
 - [[Data IO]] 
 - [[2) Visualization]]
 - [[Regressions]]
+
+# Table of Contents
+
+1. Data inout
