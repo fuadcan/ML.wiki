@@ -1,12 +1,9 @@
 ML in R
 =======
 
-- [[Home]] 
-- [[Data IO]] 
-- [[2) Visualization]]
-- [[Regressions]]
-
-# Table of Contents
-
-1. [[Data IO]] 
-2. [[2) Visualization]]
+0. [[Home]] 
+1. [[Data Read/Write]]
+2. [[Visualization]]
+   1. [[ggplot2]]
+   1. [[plotly]]
+3. [[Regressions]]
