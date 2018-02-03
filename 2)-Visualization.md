@@ -56,7 +56,7 @@ title("MPG vs Weight")
 ```
 
 
-![png](2_Visualization_files/2_Visualization_5_0.png)
+![png](../2_Visualization_files/2_Visualization_5_0.png)
 
 
 and the snytax is easier to keep in mind when adding line.
