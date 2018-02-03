@@ -8,4 +8,5 @@ ML in R
 
 # Table of Contents
 
-1. Data inout
+1. [[Data IO]] 
+2. [[2) Visualization]]
