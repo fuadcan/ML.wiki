@@ -42,7 +42,7 @@ title("MPG vs Weight")
 ```
 
 
-![png](2_Visualization_files/2_Visualization_3_0.png)
+[[https://github.com/fuadcan/ML/Notebooks/2_Visualization_files/2_Visualization_files/2_Visualization_3_0.png|alt=octocat]]
 
 
 ### R Friendly way
@@ -55,8 +55,7 @@ plot(mpg ~ weight,data=Auto)
 title("MPG vs Weight")
 ```
 
-
-![png](../2_Visualization_files/2_Visualization_5_0.png)
+[[https://github.com/fuadcan/ML/Notebooks/2_Visualization_files/2_Visualization_files/2_Visualization_5_0.png|alt=octocat]]
 
 
 and the snytax is easier to keep in mind when adding line.
@@ -70,5 +69,5 @@ title("MPG vs Weight")
 ```
 
 
-![png](2_Visualization_files/2_Visualization_7_0.png)
+[[https://github.com/fuadcan/ML/Notebooks/2_Visualization_files/2_Visualization_files/2_Visualization_7_0.png|alt=octocat]]
 
