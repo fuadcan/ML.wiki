@@ -1,3 +1,7 @@
-1. Data Read/Write
-2. Viz
-* [2-d rigid-body transformations](
+ML in R
+=======
+
+- [[Home]] 
+- [[Data IO]] 
+- [[Viz]]
+- [[Regressions]]
